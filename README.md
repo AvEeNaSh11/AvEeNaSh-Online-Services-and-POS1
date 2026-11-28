@@ -39,15 +39,15 @@
     </div>
   </section>  <section>
     <h2>Special Promo</h2>
-    <p>🎁 Enjoy 5% bonus data on your first 3 top-ups! Limited-time offer.</p>
+    <p>🎁 Enjoy free 1GB for every 3GB data on your first 3 top-ups! Limited-time offer.</p>
   </section>  <section>
     [<p>Click the button below to make secure payments for any of our services](https://paystack.shop/pay/dkx55efh5q).</p>
     <a href="[https://paystack.com/pay/aveenashservices](https://paystack.shop/pay/dkx55efh5q)" target="_blank" class="cta-button">Pay Now</a>
   </section>  <section>
     <h2>Contact Us</h2>
-    <p>📞 Phone: 08162737159 | 09021564696 | 09020263686</p>
-    <p>📱 WhatsApp: 09075057520</p>
-    <p>📧 Email: aidrisaliyu0@gmail.com</p>
+    <p>📞 Phone: 08162737159 | 09075057520 | 09020263686</p>
+    <p>📱 WhatsApp: 09020263686</p>
+    <p>📧 Email: aveenash000@gmail.com</p>
   </section>  <footer>
     <p>&copy; 2025 AvEeNaSh Online Services & POS. All rights reserved.</p>
   </footer>
